@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&family=Manrope:wght@200;300;400;500;600;700;800&display=swap');
+
+@theme {
+  --font-headline: "Space Grotesk", sans-serif;
+  --font-body: "Manrope", sans-serif;
+
+  --color-primary: #fff6df;
+  --color-primary-container: #ffd700;
+  --color-primary-fixed-dim: #e9c400;
+  --color-surface: #131313;
+  --color-surface-dim: #0e0e0e;
+  --color-surface-container: #1f1f1f;
+  --color-surface-container-low: #1b1b1b;
+  --color-surface-container-highest: #353535;
+  --color-on-surface: #e2e2e2;
+  --color-on-surface-variant: #d0c6ab;
+  --color-on-primary-container: #3a3000;
+  --color-outline-variant: rgba(77, 71, 50, 0.15);
+  --color-tertiary-container: #cedce3;
+
+  --radius-default: 0.25rem;
+  --radius-md: 0.375rem;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-body antialiased;
+  }
+}
+
+.metallic-glow {
+  background: linear-gradient(45deg, #e9c400, #ffd700);
+  box-shadow: 0 0 40px rgba(233, 196, 0, 0.4);
+}
+
+.glass-morphism {
+  @apply bg-surface-container-highest/60 backdrop-blur-xl border border-outline-variant;
+}
+
+.text-gradient-gold {
+  @apply bg-clip-text text-transparent bg-linear-to-br from-primary-fixed-dim to-primary-container;
+}
